@@ -1,0 +1,3 @@
+# WtDtCore
+
+source: `{{ page.path }}`
